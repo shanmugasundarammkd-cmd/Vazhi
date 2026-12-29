@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "7.4",
-  "apkUrl": "https://muse.ai/files/1504264146105965/1436766828324230/rsgjm31pb9ivrp9easqm77li/ShamVazhi.apk",
-  "notes": "⭕ Measure வளையம் (OruxMaps மாதிரி): map நடுவுல வளையம் இருக்கும், map-ஐ finger-ல move பண்ணா உன்கிட்ட இருந்து அந்த இடம் எவ்வளவு தூரம் + degree கீழ தெரியும். 📏 button ON பண்ணா அந்த வளைய இடம் start ஆகும், அங்க இருந்து move பண்ற இடம் வரை தூரம் தெரியும்; OFF பண்ணா திரும்ப உன்கிட்ட இருந்து. ➤ நீ இருக்க இடம் arrow, target-க்கு blue line மட்டும் தான், extra line இல்ல. 👆 Create வரணும்னா 2 second அழுத்தி வைக்கணும், சும்மா touch பண்ணா வராது. 🔄 அழுத்தி update பண்ணு, saved places/settings அப்படியே இருக்கும்."
+  "versionCode": 19,
+  "versionName": "7.5",
+  "apkUrl": "https://muse.ai/files/1504264146105965/1889891585490984/e08f9ay7s5xo8p40x9tpeu36/ShamVazhi.apk",
+  "notes": "➕ Waypoint Create சின்னதா மாத்தியாச்சு: screen மேலேயே வரும், keyboard வந்தாலும் மறையாது, 💾 Save மேலேயே தெரியும். பேர் மட்டும் பெருசா, கடல் பேர் list சின்ன ▼ அழுத்தினா வரும், பக்கத்துல 🖼▼ gallery/camera. கீழ Latitude, Longitude, Degree, தூரம்+unit எல்லாம் ஒண்ணா தெரியும் — Lat/Lon மாத்தினா degree/தூரம் மாறும், degree/தூரம் மாத்தினா Lat/Lon மாறும். 🔄 அழுத்தி update பண்ணு, saved places/settings அப்படியே இருக்கும்."
 }
