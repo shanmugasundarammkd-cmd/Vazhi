@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "7.3",
-  "apkUrl": "https://muse.ai/files/1504264146105965/1717226880135358/ualvz8edoml2778gyy305j1s/ShamVazhi.apk",
-  "notes": "🧰 Tools புதுசு: 🕐 Clock நேரம் (seconds-ஓட ஓடும்), 🌅 Sunrise / 🌇 Sunset நேரம், 🌙 Moonrise / Moonset + நிலா % (அமாவாசை/பௌர்ணமி), 🌊 கடல் ஆழம் approx (internet இருக்கும் போது tap பண்ணா GEBCO map-ல பாக்கும், exact இல்ல, phone-ஆல அளக்க முடியாது). எல்லாம் ⚙ Settings → 🧰 Tools-ல. Dashboard-ல காட்டணும்னா Dashboard settings-ல clock/sun/moon/depth ON பண்ணு. 🔄 அழுத்தி update பண்ணு, saved places/settings அப்படியே இருக்கும்."
+  "versionCode": 18,
+  "versionName": "7.4",
+  "apkUrl": "https://muse.ai/files/1504264146105965/1436766828324230/rsgjm31pb9ivrp9easqm77li/ShamVazhi.apk",
+  "notes": "⭕ Measure வளையம் (OruxMaps மாதிரி): map நடுவுல வளையம் இருக்கும், map-ஐ finger-ல move பண்ணா உன்கிட்ட இருந்து அந்த இடம் எவ்வளவு தூரம் + degree கீழ தெரியும். 📏 button ON பண்ணா அந்த வளைய இடம் start ஆகும், அங்க இருந்து move பண்ற இடம் வரை தூரம் தெரியும்; OFF பண்ணா திரும்ப உன்கிட்ட இருந்து. ➤ நீ இருக்க இடம் arrow, target-க்கு blue line மட்டும் தான், extra line இல்ல. 👆 Create வரணும்னா 2 second அழுத்தி வைக்கணும், சும்மா touch பண்ணா வராது. 🔄 அழுத்தி update பண்ணு, saved places/settings அப்படியே இருக்கும்."
 }
