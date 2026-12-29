@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "6.6",
-  "apkUrl": "https://muse.ai/files/1504264146105965/2242869296604893/0y9671nnmixb12lb3b7h0408/ShamVazhi.apk",
-  "notes": "Button layout புதுசு: வலது கீழ 3 button — ◎ GPS on/off, 📍 Location save, ● Track record. இடது 3 button — 🔄 Refresh, ＋ Zoom in, － Zoom out. மொத்தம் 6 button மட்டும், full screen map. Settings > Tools > 🔘 Button settings-ல எத்தனை button, எந்த பக்கம்னு நீயே மாத்தலாம். ⚙ Settings வேணும்னா 👆 இல்ல மேல bar-ஐ long press பண்ணு. Manage Tracks / Manage Waypoints: பாக்க, பேர் மாத்த, நீக்க, GPX export. 📥 Import GPX option ready (OruxMaps file). 🔄 அழுத்தி update பண்ணு, saved places, settings அப்படியே இருக்கும்."
+  "versionCode": 11,
+  "versionName": "6.7",
+  "apkUrl": "https://muse.ai/files/1504264146105965/1676796664194340/0a6pm5t5ttkfvfjr0308m4ny/ShamVazhi.apk",
+  "notes": "🌐 Language settings முதல் option: தமிழ், English, அப்புறம் Hindi, Malayalam, Telugu, Kannada, Arabic, Urdu, Bengali, Sinhala உட்பட உலக மொழிகள் நிறைய. தமிழ்/English full-ஆ வரும், மத்த மொழில முக்கிய settings/dashboard வார்த்தைகள் அந்த மொழில வரும். கோடு தடிமன் settings: 🛤 Track கோடு, 🔵 GMC கோடு, 🟠 Heading கோடு — 1, 2, 3, 4, 5 mm தேர்ந்தெடுக்கலாம் (Track settings / Map settings-ல tap பண்ணா மாறும்). 🔄 அழுத்தி update பண்ணு, saved places, settings எல்லாம் அப்படியே இருக்கும்."
 }
