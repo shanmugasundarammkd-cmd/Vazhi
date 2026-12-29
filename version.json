@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "6.8",
-  "apkUrl": "https://muse.ai/files/1504264146105965/1780917693657779/eu39l51h19o4fng8494nh7jq/ShamVazhi.apk",
-  "notes": "📍 Map-ல எங்க வேணும்னாலும் long press பண்ணு (தூர இடம் கூட): அந்த இடத்தோட Lat/Lon தெரியும், waypoint Save பண்ணலாம், Go to waypoint (target, blue line) வைக்கலாம், அங்க இருந்து தூரம் அளக்கலாம். 📏 Measure: ரெண்டு/பல இடம் tap பண்ணா மொத்த தூரம் screen-ல தெரியும் (Units-ல km/m/feet/nautical miles). 👆 ஒரு tap = buttons/dashboard வரும், திரும்ப tap = மறையும். ℹ Speed • target பேர் • மீதி தூரம் ஒரே சின்ன line-ல மேல/கீழ (Dashboard settings-ல மாத்தலாம்), எப்பவும் தெரியும். 🔄 அழுத்தி update பண்ணு, saved places, settings எல்லாம் அப்படியே இருக்கும்."
+  "versionCode": 16,
+  "versionName": "7.2",
+  "apkUrl": "https://muse.ai/files/1504264146105965/1201850648983724/f9mvrh9l7gfkfkskl6ch1rod/ShamVazhi.apk",
+  "notes": "➕ Waypoint Create புது screen: long press பண்ணி ✅ Create அழுத்தினா பேர் (மீன் இடம், நண்டு இடம், ஊறி இடம் மாதிரி பேர் tap பண்ணலாம், மாத்தவும் பண்ணலாம்), 🖼 Photo, அப்புறம் 3 option — 1) இந்த இடம் (Lat/Lon காட்டும், மாத்தலாம்) 2) Latitude/Longitude நீயே type பண்ணு 3) Degree + தூரம் (km/metre/feet/nautical/mile). எதையும் மாத்திக்கலாம், 💾 Save அழுத்தினா தான் save ஆகும். Waypoint settings ➕ Create-லயும் அதே screen. 🔄 அழுத்தி update பண்ணு, saved places/settings அப்படியே இருக்கும்."
 }
