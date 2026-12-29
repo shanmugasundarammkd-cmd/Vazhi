@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "6.3",
-  "apkUrl": "https://muse.ai/files/1504264146105965/1453439919894081/0ntfhfkvfkxb5059tqq2yv0s/ShamVazhi.apk",
-  "notes": "Settings இப்போ பிரிவா இருக்கும்: 📊 Dashboard, 🗺 Map, 🛤 Track, 🧰 Tools. ஒவ்வொண்ணையும் அழுத்தினா அதோட options வரும், ⬅ பின்னாடி அழுத்தினா திரும்ப வரும். 🔄 அழுத்தி update பண்ணு, saved places, settings எல்லாம் அப்படியே இருக்கும்."
+  "versionCode": 9,
+  "versionName": "6.5",
+  "apkUrl": "https://muse.ai/files/1504264146105965/1222924770309579/i9dgxvjhya9fx6z49p1r6l23/ShamVazhi.apk",
+  "notes": "Navigation lines: 🔵 நீல கோடு உன் இடத்துல இருந்து target waypoint-க்கு நேரா (GMC line). 🟠 ஆரஞ்சு கோடு நீ போற திசையில (heading line) — ரெண்டு கோடும் ஒண்ணா இருந்தா நேரா போற, விலகினா திசை மாறுதுன்னு தெரியும். Waypoint panel-ல ✅ நேரா / ⬅➡ திரும்பு degree காட்டும். Map settings-ல கோடு on/off, நிறம், heading நீளம் மாத்தலாம். 🔄 அழுத்தி update பண்ணு, saved places, settings அப்படியே இருக்கும்."
 }
