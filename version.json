@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "6.7",
-  "apkUrl": "https://muse.ai/files/1504264146105965/1676796664194340/0a6pm5t5ttkfvfjr0308m4ny/ShamVazhi.apk",
-  "notes": "🌐 Language settings முதல் option: தமிழ், English, அப்புறம் Hindi, Malayalam, Telugu, Kannada, Arabic, Urdu, Bengali, Sinhala உட்பட உலக மொழிகள் நிறைய. தமிழ்/English full-ஆ வரும், மத்த மொழில முக்கிய settings/dashboard வார்த்தைகள் அந்த மொழில வரும். கோடு தடிமன் settings: 🛤 Track கோடு, 🔵 GMC கோடு, 🟠 Heading கோடு — 1, 2, 3, 4, 5 mm தேர்ந்தெடுக்கலாம் (Track settings / Map settings-ல tap பண்ணா மாறும்). 🔄 அழுத்தி update பண்ணு, saved places, settings எல்லாம் அப்படியே இருக்கும்."
+  "versionCode": 12,
+  "versionName": "6.8",
+  "apkUrl": "https://muse.ai/files/1504264146105965/1780917693657779/eu39l51h19o4fng8494nh7jq/ShamVazhi.apk",
+  "notes": "📍 Map-ல எங்க வேணும்னாலும் long press பண்ணு (தூர இடம் கூட): அந்த இடத்தோட Lat/Lon தெரியும், waypoint Save பண்ணலாம், Go to waypoint (target, blue line) வைக்கலாம், அங்க இருந்து தூரம் அளக்கலாம். 📏 Measure: ரெண்டு/பல இடம் tap பண்ணா மொத்த தூரம் screen-ல தெரியும் (Units-ல km/m/feet/nautical miles). 👆 ஒரு tap = buttons/dashboard வரும், திரும்ப tap = மறையும். ℹ Speed • target பேர் • மீதி தூரம் ஒரே சின்ன line-ல மேல/கீழ (Dashboard settings-ல மாத்தலாம்), எப்பவும் தெரியும். 🔄 அழுத்தி update பண்ணு, saved places, settings எல்லாம் அப்படியே இருக்கும்."
 }
