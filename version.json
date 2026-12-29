@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "6.5",
-  "apkUrl": "https://muse.ai/files/1504264146105965/1222924770309579/i9dgxvjhya9fx6z49p1r6l23/ShamVazhi.apk",
-  "notes": "Navigation lines: 🔵 நீல கோடு உன் இடத்துல இருந்து target waypoint-க்கு நேரா (GMC line). 🟠 ஆரஞ்சு கோடு நீ போற திசையில (heading line) — ரெண்டு கோடும் ஒண்ணா இருந்தா நேரா போற, விலகினா திசை மாறுதுன்னு தெரியும். Waypoint panel-ல ✅ நேரா / ⬅➡ திரும்பு degree காட்டும். Map settings-ல கோடு on/off, நிறம், heading நீளம் மாத்தலாம். 🔄 அழுத்தி update பண்ணு, saved places, settings அப்படியே இருக்கும்."
+  "versionCode": 10,
+  "versionName": "6.6",
+  "apkUrl": "https://muse.ai/files/1504264146105965/2242869296604893/0y9671nnmixb12lb3b7h0408/ShamVazhi.apk",
+  "notes": "Button layout புதுசு: வலது கீழ 3 button — ◎ GPS on/off, 📍 Location save, ● Track record. இடது 3 button — 🔄 Refresh, ＋ Zoom in, － Zoom out. மொத்தம் 6 button மட்டும், full screen map. Settings > Tools > 🔘 Button settings-ல எத்தனை button, எந்த பக்கம்னு நீயே மாத்தலாம். ⚙ Settings வேணும்னா 👆 இல்ல மேல bar-ஐ long press பண்ணு. Manage Tracks / Manage Waypoints: பாக்க, பேர் மாத்த, நீக்க, GPX export. 📥 Import GPX option ready (OruxMaps file). 🔄 அழுத்தி update பண்ணு, saved places, settings அப்படியே இருக்கும்."
 }
