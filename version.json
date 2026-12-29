@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "7.6",
-  "apkUrl": "https://muse.ai/files/1504264146105965/1792082575673768/vmlwk3mjxcjp3jnpnlsltq8n/ShamVazhi.apk",
-  "notes": "☰ மேல left corner-ல settings button, பக்கத்துல Sham Vazhi பேர். அதுக்கு கீழ ஒரே line-ல left-ல target பேர், right-ல target தூரம். 🟠 GMC line சரி பண்ணியாச்சு: arrow mark-ல இருந்து நேரா முன்னாடி போகும், arrow எந்த பக்கம் திரும்புதோ GMC line-ம் அந்த பக்கம் திரும்பும். 🔵 Blue line target-க்கு மட்டும். GMC line blue line மேல வந்தா நேரா target-க்கு போறீங்கன்னு அர்த்தம். Waypoint மேல green line இல்ல. GMC on/off, தடிமன் Map settings-ல இருக்கு. 🔄 அழுத்தி update பண்ணு, saved places/settings அப்படியே இருக்கும்."
+  "versionCode": 21,
+  "versionName": "7.7",
+  "apkUrl": "https://muse.ai/files/1504264146105965/1895641184952654/4mtvcz8kdm662ot3svb7tkt5/ShamVazhi.apk",
+  "notes": "🧹 Screen clean: rose/purple target box நீக்கியாச்சு — target பேர்+தூரம் மேல line-ல மட்டும். ⬇ Bottom bar-ல பெரிய speedometer default, மத்தது (target, தூரம், degree, clock, sun, moon, depth, lat/lon) Dashboard settings-ல Top bar / Bottom bar select பண்ணா தான் வரும். 🌐 Map language: English default — உலகம் முழுக்க English பேர் (Arabic வராது). Map settings-ல Local / தமிழ் மாத்தலாம் (தமிழ் map tile free-ஆ இல்ல, English பேர் காட்டும்). 🛰 Satellite map-ல town/street பேர் detail மேல வரும் (hybrid). எல்லா map-ம் offline download/cache வேலை செய்யும். 🔄 அழுத்தி update பண்ணு, saved places/settings அப்படியே இருக்கும்."
 }
