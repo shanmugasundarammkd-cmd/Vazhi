@@ -1,0 +1,34 @@
+<!doctype html><html lang="ta"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Vazhi – offline GPS</title>
+<link rel="manifest" href="manifest.json">
+<style>
+:root{--bg:#eef3ee;--fg:#10261c;--card:#fff;--ac:#0b6e4f;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1b16;--fg:#e4f1ea;--card:#172b23;--ac:#4fd1a1;color-scheme:dark}}
+body{margin:0 auto;max-width:28rem;padding:1rem;background:var(--bg);color:var(--fg);font:1rem/1.5 system-ui,sans-serif}
+#pos{font-size:1.5rem;font-weight:700}
+input,button{font:inherit;padding:.7rem;border-radius:.5rem;border:1px solid var(--ac);background:var(--card);color:var(--fg)}
+input{width:100%;box-sizing:border-box;margin-bottom:.5rem}
+li{display:flex;gap:.75rem;align-items:center;background:var(--card);padding:.75rem;margin:.5rem 0;border-radius:.5rem}
+ul{list-style:none;padding:0}.a{font-size:2rem;color:var(--ac)}.n{flex:1;overflow-wrap:anywhere}
+</style></head><body>
+<h1>Vazhi</h1><p id="pos">GPS thedudhu…</p><p id="acc"></p>
+<input id="name" placeholder="Idathin peyar (veedu, kadai…)">
+<button id="save">Indha idathai save pannu</button>
+<ul id="list"></ul>
+<script>
+const $=id=>document.getElementById(id);let here=null,places=[];
+try{places=JSON.parse(localStorage.getItem('vazhi'))||[]}catch(e){}
+const store=()=>{try{localStorage.setItem('vazhi',JSON.stringify(places))}catch(e){alert('Save aagavillai')}};
+const r=d=>d*Math.PI/180;
+function dist(a,b){const x=Math.sin(r(b.lat-a.lat)/2)**2+Math.cos(r(a.lat))*Math.cos(r(b.lat))*Math.sin(r(b.lon-a.lon)/2)**2;return 12742000*Math.asin(Math.sqrt(x))}
+function bear(a,b){const d=r(b.lon-a.lon),y=Math.sin(d)*Math.cos(r(b.lat)),x=Math.cos(r(a.lat))*Math.sin(r(b.lat))-Math.sin(r(a.lat))*Math.cos(r(b.lat))*Math.cos(d);return(Math.atan2(y,x)*180/Math.PI+360)%360}
+const dirs=['Vadakku','Vada-kizhakku','Kizhakku','Then-kizhakku','Therku','Then-merku','Merku','Vada-merku'];
+function draw(){$('list').textContent='';places.forEach((p,i)=>{const li=document.createElement('li'),a=document.createElement('span'),n=document.createElement('span'),x=document.createElement('button');a.className='a';n.className='n';a.textContent='↑';
+let t=p.name;if(here){const d=dist(here,p),b=bear(here,p);a.style.transform=`rotate(${b}deg)`;t+=' · '+(d<1000?Math.round(d)+' m':(d/1000).toFixed(2)+' km')+' · '+dirs[Math.round(b/45)%8]}
+n.textContent=t;x.textContent='Neekku';x.onclick=()=>{if(x.textContent==='Uruthiya?'){places.splice(i,1);store();draw()}else x.textContent='Uruthiya?'};li.append(a,n,x);$('list').append(li)})}
+$('save').onclick=()=>{if(!here){$('acc').textContent='Konjam porunga, GPS innum kidaikkala.';return}places.push({name:$('name').value.trim()||'Idam '+(places.length+1),lat:here.lat,lon:here.lon});$('name').value='';store();draw()};
+if(navigator.geolocation)navigator.geolocation.watchPosition(g=>{const c=g.coords;here={lat:c.latitude,lon:c.longitude};$('pos').textContent=here.lat.toFixed(5)+', '+here.lon.toFixed(5);$('acc').textContent='Thuliyam: ±'+Math.round(c.accuracy)+' m. Ambu mele = vadakku.';draw()},e=>{$('pos').textContent='GPS kidaikkala';$('acc').textContent=e.code===1?'Location permission-ai allow pannunga.':'Veliye poi konjam kaathirunga.'},{enableHighAccuracy:true});
+else $('pos').textContent='Indha browser-il GPS illai';
+if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+draw();
+</script></body></html>
