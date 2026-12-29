@@ -1,34 +1,85 @@
 <!doctype html><html lang="ta"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>Vazhi – offline GPS</title>
-<link rel="manifest" href="manifest.json">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sham Vazhi – சாம் வழி</title>
+<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0b6b50">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
-:root{--bg:#eef3ee;--fg:#10261c;--card:#fff;--ac:#0b6e4f;color-scheme:light}
-@media(prefers-color-scheme:dark){:root{--bg:#0d1b16;--fg:#e4f1ea;--card:#172b23;--ac:#4fd1a1;color-scheme:dark}}
-body{margin:0 auto;max-width:28rem;padding:1rem;background:var(--bg);color:var(--fg);font:1rem/1.5 system-ui,sans-serif}
-#pos{font-size:1.5rem;font-weight:700}
-input,button{font:inherit;padding:.7rem;border-radius:.5rem;border:1px solid var(--ac);background:var(--card);color:var(--fg)}
-input{width:100%;box-sizing:border-box;margin-bottom:.5rem}
-li{display:flex;gap:.75rem;align-items:center;background:var(--card);padding:.75rem;margin:.5rem 0;border-radius:.5rem}
-ul{list-style:none;padding:0}.a{font-size:2rem;color:var(--ac)}.n{flex:1;overflow-wrap:anywhere}
+:root{--bg:#0d1b16;--fg:#e4f1ea;--card:#172b23;--ac:#4fd1a1}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:1rem/1.45 system-ui,sans-serif}
+header{padding:.7rem 1rem;background:#0b6b50;color:#fff}h1{margin:0;font-size:1.4rem}
+#map{height:42vh;background:#123}
+main{padding:.8rem;max-width:34rem;margin:auto}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.box{background:var(--card);border-radius:.6rem;padding:.6rem}.box b{font-size:1.25rem;display:block}
+button,input{font:inherit;padding:.75rem;border-radius:.6rem;border:1px solid var(--ac);background:var(--card);color:var(--fg);width:100%;margin:.35rem 0}
+button.on{background:#0b6b50;color:#fff;font-weight:700}
+li{background:var(--card);border-radius:.6rem;padding:.7rem;margin:.5rem 0;list-style:none}
+ul{padding:0}.arrow{font-size:1.8rem;color:var(--ac);display:inline-block}
+small{opacity:.85}
 </style></head><body>
-<h1>Vazhi</h1><p id="pos">GPS thedudhu…</p><p id="acc"></p>
-<input id="name" placeholder="Idathin peyar (veedu, kadai…)">
-<button id="save">Indha idathai save pannu</button>
-<ul id="list"></ul>
+<header><h1>🧭 Sham Vazhi — சாம் வழி</h1><small>Offline GPS · கடல் வழி</small></header>
+<div id="map"></div><main>
+<div class="grid">
+<div class="box">இடம் (Lat, Lon)<b id="pos">GPS தேடுது…</b><small id="acc"></small></div>
+<div class="box">Speed<b id="spd">–</b><small id="kn"></small></div>
+<div class="box">Compass திசை<b id="cmp">–</b><small>போற திசை</small></div>
+<div class="box">Track<b id="trk">0 m · 00:00</b><small id="trk2"></small></div>
+</div>
+<button id="trackBtn">▶ Track start பண்ணு</button>
+<input id="name" placeholder="இடத்தின் பேர் (வீடு, கரை, மீன் இடம்…)">
+<button id="save">📍 இந்த இடத்தை save பண்ணு</button>
+<h2>Save பண்ண இடங்கள்</h2><ul id="list"></ul>
+<p><small>குறிப்பு: Website-ல track ஆக screen on-ல இருக்கணும். Map முதல்ல internet-ல load பண்ணினா, அப்புறம் offline-லயும் வரும்.</small></p>
+</main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
-const $=id=>document.getElementById(id);let here=null,places=[];
-try{places=JSON.parse(localStorage.getItem('vazhi'))||[]}catch(e){}
-const store=()=>{try{localStorage.setItem('vazhi',JSON.stringify(places))}catch(e){alert('Save aagavillai')}};
+const $=id=>document.getElementById(id);let here=null,places=[],track=[],tracking=false,t0=0,watch=null,wake=null;
+try{places=JSON.parse(localStorage.getItem('shamvazhi-places'))||JSON.parse(localStorage.getItem('vazhi'))||[]}catch(e){}
+try{track=JSON.parse(localStorage.getItem('shamvazhi-track'))||[]}catch(e){}
+let map,meMark,line;
+if(window.L){map=L.map('map').setView([24.45,54.37],12);L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap'}).addTo(map);line=L.polyline(track.map(p=>[p.lat,p.lon]),{color:'red',weight:4}).addTo(map)}
 const r=d=>d*Math.PI/180;
-function dist(a,b){const x=Math.sin(r(b.lat-a.lat)/2)**2+Math.cos(r(a.lat))*Math.cos(r(b.lat))*Math.sin(r(b.lon-a.lon)/2)**2;return 12742000*Math.asin(Math.sqrt(x))}
-function bear(a,b){const d=r(b.lon-a.lon),y=Math.sin(d)*Math.cos(r(b.lat)),x=Math.cos(r(a.lat))*Math.sin(r(b.lat))-Math.sin(r(a.lat))*Math.cos(r(b.lat))*Math.cos(d);return(Math.atan2(y,x)*180/Math.PI+360)%360}
-const dirs=['Vadakku','Vada-kizhakku','Kizhakku','Then-kizhakku','Therku','Then-merku','Merku','Vada-merku'];
-function draw(){$('list').textContent='';places.forEach((p,i)=>{const li=document.createElement('li'),a=document.createElement('span'),n=document.createElement('span'),x=document.createElement('button');a.className='a';n.className='n';a.textContent='↑';
-let t=p.name;if(here){const d=dist(here,p),b=bear(here,p);a.style.transform=`rotate(${b}deg)`;t+=' · '+(d<1000?Math.round(d)+' m':(d/1000).toFixed(2)+' km')+' · '+dirs[Math.round(b/45)%8]}
-n.textContent=t;x.textContent='Neekku';x.onclick=()=>{if(x.textContent==='Uruthiya?'){places.splice(i,1);store();draw()}else x.textContent='Uruthiya?'};li.append(a,n,x);$('list').append(li)})}
-$('save').onclick=()=>{if(!here){$('acc').textContent='Konjam porunga, GPS innum kidaikkala.';return}places.push({name:$('name').value.trim()||'Idam '+(places.length+1),lat:here.lat,lon:here.lon});$('name').value='';store();draw()};
-if(navigator.geolocation)navigator.geolocation.watchPosition(g=>{const c=g.coords;here={lat:c.latitude,lon:c.longitude};$('pos').textContent=here.lat.toFixed(5)+', '+here.lon.toFixed(5);$('acc').textContent='Thuliyam: ±'+Math.round(c.accuracy)+' m. Ambu mele = vadakku.';draw()},e=>{$('pos').textContent='GPS kidaikkala';$('acc').textContent=e.code===1?'Location permission-ai allow pannunga.':'Veliye poi konjam kaathirunga.'},{enableHighAccuracy:true});
-else $('pos').textContent='Indha browser-il GPS illai';
+const dist=(a,b)=>{const x=Math.sin(r(b.lat-a.lat)/2)**2+Math.cos(r(a.lat))*Math.cos(r(b.lat))*Math.sin(r(b.lon-a.lon)/2)**2;return 12742000*Math.asin(Math.sqrt(x))};
+const bear=(a,b)=>{const d=r(b.lon-a.lon),y=Math.sin(d)*Math.cos(r(b.lat)),x=Math.cos(r(a.lat))*Math.sin(r(b.lat))-Math.sin(r(a.lat))*Math.cos(r(b.lat))*Math.cos(d);return(Math.atan2(y,x)*180/Math.PI+360)%360};
+const dirs=['வடக்கு','வட-கிழக்கு','கிழக்கு','தென்-கிழக்கு','தெற்கு','தென்-மேற்கு','மேற்கு','வட-மேற்கு'];
+const fmtD=d=>d<1000?Math.round(d)+' m':(d/1000).toFixed(2)+' km';
+let speedKmh=0;
+function draw(){const ul=$('list');ul.textContent='';places.forEach((p,i)=>{const li=document.createElement('li');
+let info=p.lat.toFixed(5)+', '+p.lon.toFixed(5),deg=0;
+if(here){const d=dist(here,p);deg=bear(here,p);const v=speedKmh>2?speedKmh:15;const mins=d/1000/v*60;
+info+=`<br><span class="arrow" style="transform:rotate(${deg}deg)">↑</span> ${fmtD(d)} · ${Math.round(deg)}° ${dirs[Math.round(deg/45)%8]}<br>போக நேரம்: ~${mins<60?Math.round(mins)+' நிமிஷம்':(mins/60).toFixed(1)+' மணி நேரம்'}`}
+li.innerHTML=`<b></b><br>${info}<br>`;li.querySelector('b').textContent='📍 '+p.name;
+const go=document.createElement('button');go.textContent='இந்த இடத்துக்கு வழி காட்டு';go.onclick=()=>{if(map){map.setView([p.lat,p.lon],14);L.marker([p.lat,p.lon]).addTo(map).bindPopup(p.name).openPopup()}window.scrollTo({top:0,behavior:'smooth'})};
+const del=document.createElement('button');del.textContent='நீக்கு';del.onclick=()=>{if(del.textContent==='உறுதியா?'){places.splice(i,1);localStorage.setItem('shamvazhi-places',JSON.stringify(places));draw()}else del.textContent='உறுதியா?'};
+li.append(go,del);ul.append(li)});
+if(map)places.forEach(p=>L.circleMarker([p.lat,p.lon],{radius:6,color:'yellow'}).addTo(map));
+let td=0;for(let i=1;i<track.length;i++)td+=dist(track[i-1],track[i]);
+const secs=tracking?Math.floor((Date.now()-t0)/1000):0;
+$('trk').textContent=fmtD(td)+' · '+String(Math.floor(secs/60)).padStart(2,'0')+':'+String(secs%60).padStart(2,'0');
+$('trk2').textContent=tracking?'● Record ஆகுது':'Track நின்னுருக்கு';}
+setInterval(()=>{if(tracking)draw()},1000);
+function onPos(g){const c=g.coords;here={lat:c.latitude,lon:c.longitude};
+$('pos').textContent=here.lat.toFixed(5)+', '+here.lon.toFixed(5);
+$('acc').textContent='துல்லியம் ±'+Math.round(c.accuracy)+' m';
+speedKmh=c.speed!=null&&c.speed>=0?c.speed*3.6:0;
+$('spd').textContent=speedKmh.toFixed(1)+' km/h';$('kn').textContent=(speedKmh/1.852).toFixed(1)+' knots';
+if(c.heading!=null&&!isNaN(c.heading))$('cmp').textContent=Math.round(c.heading)+'° '+dirs[Math.round(c.heading/45)%8];
+if(map){if(!meMark)meMark=L.marker([here.lat,here.lon]).addTo(map);else meMark.setLatLng([here.lat,here.lon]);if(tracking)map.panTo([here.lat,here.lon])}
+if(tracking){const last=track[track.length-1];if(!last||dist(last,here)>5){track.push({...here,t:Date.now()});localStorage.setItem('shamvazhi-track',JSON.stringify(track));if(line)line.setLatLngs(track.map(p=>[p.lat,p.lon]))}}
+draw()}
+function startWatch(){if(watch!=null)return;if(!navigator.geolocation){$('pos').textContent='GPS இல்லை';return}
+watch=navigator.geolocation.watchPosition(onPos,e=>{$('pos').textContent='GPS கிடைக்கல';$('acc').textContent=e.code===1?'Location Allow பண்ணுங்க':'வெளியே போய் காத்திருங்க'},{enableHighAccuracy:true,maximumAge:1000})}
+startWatch();
+window.addEventListener('deviceorientationabsolute',e=>{if(e.alpha!=null){const h=(360-e.alpha)%360;$('cmp').textContent=Math.round(h)+'° '+dirs[Math.round(h/45)%8]}});
+$('save').onclick=()=>{if(!here){alert('GPS இன்னும் கிடைக்கல, கொஞ்சம் பொறுங்க');return}
+places.push({name:$('name').value.trim()||'இடம் '+(places.length+1),lat:here.lat,lon:here.lon});$('name').value='';
+localStorage.setItem('shamvazhi-places',JSON.stringify(places));draw();alert('Save ஆயிடுச்சு 📍')};
+$('trackBtn').onclick=async()=>{tracking=!tracking;
+if(tracking){t0=Date.now();track=[];localStorage.setItem('shamvazhi-track','[]');if(line)line.setLatLngs([]);
+$('trackBtn').textContent='⏹ Track stop பண்ணு';$('trackBtn').classList.add('on');
+try{wake=await navigator.wakeLock.request('screen')}catch(e){}}
+else{$('trackBtn').textContent='▶ Track start பண்ணு';$('trackBtn').classList.remove('on');if(wake)wake.release()}
+draw()};
 if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 draw();
 </script></body></html>
