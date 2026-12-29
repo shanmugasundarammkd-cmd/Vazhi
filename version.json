@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "7.5",
-  "apkUrl": "https://muse.ai/files/1504264146105965/1889891585490984/e08f9ay7s5xo8p40x9tpeu36/ShamVazhi.apk",
-  "notes": "➕ Waypoint Create சின்னதா மாத்தியாச்சு: screen மேலேயே வரும், keyboard வந்தாலும் மறையாது, 💾 Save மேலேயே தெரியும். பேர் மட்டும் பெருசா, கடல் பேர் list சின்ன ▼ அழுத்தினா வரும், பக்கத்துல 🖼▼ gallery/camera. கீழ Latitude, Longitude, Degree, தூரம்+unit எல்லாம் ஒண்ணா தெரியும் — Lat/Lon மாத்தினா degree/தூரம் மாறும், degree/தூரம் மாத்தினா Lat/Lon மாறும். 🔄 அழுத்தி update பண்ணு, saved places/settings அப்படியே இருக்கும்."
+  "versionCode": 20,
+  "versionName": "7.6",
+  "apkUrl": "https://muse.ai/files/1504264146105965/1792082575673768/vmlwk3mjxcjp3jnpnlsltq8n/ShamVazhi.apk",
+  "notes": "☰ மேல left corner-ல settings button, பக்கத்துல Sham Vazhi பேர். அதுக்கு கீழ ஒரே line-ல left-ல target பேர், right-ல target தூரம். 🟠 GMC line சரி பண்ணியாச்சு: arrow mark-ல இருந்து நேரா முன்னாடி போகும், arrow எந்த பக்கம் திரும்புதோ GMC line-ம் அந்த பக்கம் திரும்பும். 🔵 Blue line target-க்கு மட்டும். GMC line blue line மேல வந்தா நேரா target-க்கு போறீங்கன்னு அர்த்தம். Waypoint மேல green line இல்ல. GMC on/off, தடிமன் Map settings-ல இருக்கு. 🔄 அழுத்தி update பண்ணு, saved places/settings அப்படியே இருக்கும்."
 }
