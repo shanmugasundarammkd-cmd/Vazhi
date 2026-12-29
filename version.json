@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "8.1",
-  "apkUrl": "https://muse.ai/files/1504264146105965/1173785882298779/m7lpo5eevucptwq2j78c5tem/ShamVazhi.apk",
-  "notes": "🛤 Track detail: track list-ல பேர் BOLD பெருசா, மொத்த தூரம் (km) + பயண நேரம் தெளிவா, சராசரி speed சின்னதா. Track tap பண்ணினா full detail: மொத்த தூரம், பயண நேரம், சராசரி speed, ▶ Start நேரம்+இடம் (Lat/Lon), ⏹ End நேரம்+இடம். 🔴 Track record ஆகும் போது screen-ல பெருசா: இதுவரை தூரம் + நேரம் live-ஆ தெரியும். ⭐ Map suggestion, 📍 இடம் BOLD list, Navigate/Edit/Delete/Cancel, 🔍 From→To search எல்லாம் அப்படியே. 🔄 அழுத்தி update பண்ணு, saved places/settings அப்படியே இருக்கும்."
+  "versionCode": 26,
+  "versionName": "8.2",
+  "apkUrl": "https://muse.ai/files/1504264146105965/1398068508961898/akzwsjwehjxytiuyovqxhwhd/ShamVazhi.apk",
+  "notes": "🏍 Bike safety fix: Bike route இனிமே highway avoid பண்ணி தேடும் — E11 மாதிரி பெரிய highway வழியா காட்டாது (Abu Dhabi→Dubai check பண்ணினது: highway வழி 139 km, bike வழி ~189 km, நேரம் அதிகம் ஆகும்). Route-ல highway/trunk பகுதி இருந்தா பெரிய ⚠ warning வரும்: 'bike allowed இல்லாம இருக்கலாம், fine வரும், போகாதீங்க' — அந்த வழியை safe-ன்னு நினைக்காதீங்க, sign board தான் final, சந்தேகம்னா Car mode/Google Maps check பண்ணுங்க. 🔄 அழுத்தி update பண்ணு, saved places/settings அப்படியே இருக்கும்."
 }
