@@ -1,6 +1,1 @@
-{
-  "versionCode": 26,
-  "versionName": "8.2",
-  "apkUrl": "https://muse.ai/files/1504264146105965/1398068508961898/akzwsjwehjxytiuyovqxhwhd/ShamVazhi.apk",
-  "notes": "🏍 Bike safety fix: Bike route இனிமே highway avoid பண்ணி தேடும் — E11 மாதிரி பெரிய highway வழியா காட்டாது (Abu Dhabi→Dubai check பண்ணினது: highway வழி 139 km, bike வழி ~189 km, நேரம் அதிகம் ஆகும்). Route-ல highway/trunk பகுதி இருந்தா பெரிய ⚠ warning வரும்: 'bike allowed இல்லாம இருக்கலாம், fine வரும், போகாதீங்க' — அந்த வழியை safe-ன்னு நினைக்காதீங்க, sign board தான் final, சந்தேகம்னா Car mode/Google Maps check பண்ணுங்க. 🔄 அழுத்தி update பண்ணு, saved places/settings அப்படியே இருக்கும்."
-}
+{"apkUrl":"https://muse.ai/files/1504264146105965/1118563474540955/h78vk167us9mwmjquyzq3356/ShamVazhi.apk","notes":"Version 8.3: 1) Map-ல double touch (ரெண்டு தடவை tap) பண்ணினா map zoom ஆகும். 2) Target வச்சிருந்தா மேல header-ல சிவப்பு ✕ Cancel button வரும் (Sea mode, Road mode ரெண்டுலயும்) — அதை அழுத்தினா target, blue line, route எல்லாம் முழுசா போயிடும், அப்புறம் வேற இடம் select பண்ணலாம். Road bar-லயும் ✕ Cancel இருக்கு. 3) Back button அழுத்தினா கேட்கும்: track record ஆகிட்டு இருந்தா close பண்ணவா, track stop பண்ணவான்னு; target இருந்தா target cancel பண்ணவான்னு. 4) 🔴 REC அழுத்தினாலும் track stop/cancel பண்ணலாம். 🔄 அழுத்தி update பண்ணு, saved places/settings அப்படியே இருக்கும்.","versionCode":27,"versionName":"8.3"}
