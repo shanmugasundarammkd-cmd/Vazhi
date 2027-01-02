@@ -1,1 +1,10 @@
-{"versionCode": 16, "versionName": "2.2", "apkUrl": "https://muse.ai/files/1504264146105965/1427961335882437/ysd7bo8lr80m1e12ww3sh9ay/ShamGPS.apk", "notes": "Sham GPS 2.2 — Screen off பண்ணினாலும் track நிக்காம record ஆகும். Phone battery saver நிறுத்தினாலும், app close ஆனாலும், phone restart/update ஆனாலும் அதே track தானா தொடரும். நீ Stop அழுத்தினா மட்டும் தான் நிக்கும். முக்கியம்: Track start பண்ணும் போது Battery setting கேட்டா Allow / Unrestricted அழுத்து. Save பண்ணின இடம்/track/settings போகாது. App share OFF, update-க்கு Sham password வேணும்.", "updatePassword": "482916", "shareAppEnabled": false, "activationRequired": true, "activationCode": "739204"}
+{
+  "versionCode": 17,
+  "versionName": "2.3",
+  "apkUrl": "https://muse.ai/files/1504264146105965/1231275316131383/7a1kyonv4xu23lid7k0ttmls/ShamGPS.apk",
+  "notes": "Sham GPS 2.3 — Measure தூரம் label இப்ப bottom slides-க்கு மேல முழுசா தெரியும், பெரிய clear எழுத்து, மறையாது. Save பண்ணின இடம்/track/settings போகாது. App share OFF, update-க்கு Sham password வேணும்.",
+  "updatePassword": "482916",
+  "shareAppEnabled": false,
+  "activationRequired": true,
+  "activationCode": "739204"
+}
