@@ -1,8 +1,8 @@
 {
-  "versionCode": 19,
-  "versionName": "2.5",
-  "apkUrl": "https://muse.ai/files/1504264146105965/2098656280849431/klteymrfi4ij2apoffy9o1jo/ShamGPS.apk",
-  "notes": "Sham GPS 2.5 — Map settings-ல புது option: Map rotation. Always North = வடக்கு எப்பவும் மேலே fixed (default). Auto rotation = நாம திரும்புற திசைக்கு map திரும்பும், போற திசை மேலே வரும். ரெண்டு விரல் வச்சு map-ஐ திருப்பலாம் (pinch zoom-ம் வேலை செய்யும்), வடக்கு label தட்டினா திரும்ப north ஆயிடும். Update-க்கு password வேணாம். Save பண்ணின இடம்/track/settings போகாது.",
+  "versionCode": 20,
+  "versionName": "2.6",
+  "apkUrl": "https://muse.ai/files/1504264146105965/29777104135265539/vva86b5mcmmavfig03e5q4yl/ShamGPS.apk",
+  "notes": "Sham GPS 2.6 — இனி app uninstall பண்ணிட்டு திரும்ப install பண்ணாலும் save பண்ணின இடம், target, track, settings எல்லாம் போகாது. எல்லாம் phone-ல Documents/ShamGPS folder-ல தானா backup ஆகும்; திரும்ப install பண்ணினா தானா திரும்ப வரும். அந்த folder-ஐ delete பண்ணாத. Update-க்கு password வேணாம்.",
   "shareAppEnabled": false,
   "activationRequired": true,
   "activationCode": "739204"
