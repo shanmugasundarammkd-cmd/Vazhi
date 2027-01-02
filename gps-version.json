@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "2.3",
-  "apkUrl": "https://muse.ai/files/1504264146105965/1568561095325408/mwlzx2lrg6qqx7429zvahjsm/ShamGPS.apk",
-  "notes": "Sham GPS 2.3 — Measure தூரம் label இப்ப bottom slides-க்கு மேல முழுசா தெரியும், பெரிய clear எழுத்து, மறையாது. Update-க்கு password வேணாம், direct-ஆ Download அழுத்தினா install ஆகும். Save பண்ணின இடம்/track/settings போகாது.",
+  "versionCode": 18,
+  "versionName": "2.4",
+  "apkUrl": "https://muse.ai/files/1504264146105965/1028360659886656/fdx4c4cxiccng0h2zqi5stkc/ShamGPS.apk",
+  "notes": "Sham GPS 2.4 — Measure தூரம் label இப்ப சின்னதா, gap இல்லாம bottom slides மேலயே ஒட்டி வரும். Side buttons (ரெண்டு பக்கமும்) முழுசா தெரியும், slides பின்னாடி மறையாது. Update-க்கு password வேணாம், direct-ஆ Download அழுத்தினா install ஆகும். Save பண்ணின இடம்/track/settings போகாது.",
   "shareAppEnabled": false,
   "activationRequired": true,
   "activationCode": "739204"
