@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "2.4",
-  "apkUrl": "https://muse.ai/files/1504264146105965/1028360659886656/fdx4c4cxiccng0h2zqi5stkc/ShamGPS.apk",
-  "notes": "Sham GPS 2.4 — Measure தூரம் label இப்ப சின்னதா, gap இல்லாம bottom slides மேலயே ஒட்டி வரும். Side buttons (ரெண்டு பக்கமும்) முழுசா தெரியும், slides பின்னாடி மறையாது. Update-க்கு password வேணாம், direct-ஆ Download அழுத்தினா install ஆகும். Save பண்ணின இடம்/track/settings போகாது.",
+  "versionCode": 19,
+  "versionName": "2.5",
+  "apkUrl": "https://muse.ai/files/1504264146105965/2098656280849431/klteymrfi4ij2apoffy9o1jo/ShamGPS.apk",
+  "notes": "Sham GPS 2.5 — Map settings-ல புது option: Map rotation. Always North = வடக்கு எப்பவும் மேலே fixed (default). Auto rotation = நாம திரும்புற திசைக்கு map திரும்பும், போற திசை மேலே வரும். ரெண்டு விரல் வச்சு map-ஐ திருப்பலாம் (pinch zoom-ம் வேலை செய்யும்), வடக்கு label தட்டினா திரும்ப north ஆயிடும். Update-க்கு password வேணாம். Save பண்ணின இடம்/track/settings போகாது.",
   "shareAppEnabled": false,
   "activationRequired": true,
   "activationCode": "739204"
